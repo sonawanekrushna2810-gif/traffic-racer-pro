@@ -767,7 +767,7 @@ export default function App() {
 
   const shareScore = async () => {
     if (!finalStats) return;
-    const text = `🏎️ I scored ${finalStats.score} in Traffic Racer Pro (${(finalStats.distance / 1000).toFixed(2)} km, top speed ${finalStats.topSpeed} km/h). Can you beat me? Play: https://stately-druid-b9d958.netlify.app`;
+    const text = `🏎️ I scored ${finalStats.score} in Traffic Racer Pro (${(finalStats.distance / 1000).toFixed(2)} km, top speed ${finalStats.topSpeed} km/h). Can you beat me? Play: https://traffic-racer-pro.vercel.app`;
     try {
       if (navigator.share) {
         await navigator.share({ title: "Traffic Racer Pro", text });
