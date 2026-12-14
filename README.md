@@ -4,7 +4,7 @@ An arcade-style highway racing web game built with **React.js**, **HTML5 Canvas*
 
 **Developer:** Krushna Sonawane  
 **Repository:** [traffic-racer-pro](https://github.com/sonawanekrushna2810-gif/traffic-racer-pro)
-
+**Live Demo:** [Play Traffic Racer Pro](https://traffic-racer-pro.vercel.app)
 ---
 
 ## 🎮 Game Features
